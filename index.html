@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kilig Escapes | Romantic getaways in Tagaytay, Bohol, Batangas, Boracay and Palawan</title>
+  <meta name="description" content="Romantic day tours and island-hopping packages for couples in the Philippines, with clear schedules, inclusions and prices per guest.">
+  <meta name="theme-color" content="#F72585">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" class="brand-mark" width="34" height="34">
+        Kilig Escapes
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+              aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="site-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="match.html">Find your match</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Tips &amp; FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1675760169294-d9ccedd60d21?auto=format&amp;fit=crop&amp;q=75&amp;w=2000"
+             alt="A paraw sailboat silhouetted against an orange sunset in Boracay" fetchpriority="high">
+      </div>
+      <div class="container hero-inner">
+        <div class="row align-items-end g-5">
+          <div class="col-lg-7 hero-copy">
+            <h1 id="hero-title">Getaways for two, from Tagaytay to Palawan.</h1>
+            <p class="lead">Day tours and island-hopping packages planned for couples. Every trip shows its schedule, what's included and the price per guest before you book.</p>
+            <div class="d-flex flex-wrap gap-2 mt-4">
+              <a class="btn btn-kilig btn-lg" href="tours.html">Browse all tours</a>
+              <a class="btn btn-ghost-light btn-lg" href="match.html">Take the match quiz</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <form class="finder" id="finder-form" aria-labelledby="finder-title">
+              <div class="stamp" aria-hidden="true"><div class="stamp-inner"><svg class="stamp-heart" viewBox="0 0 16 16"><path fill="currentColor" d="M8 14.2S1.6 10.2 1.6 5.7A3.6 3.6 0 0 1 8 3.4a3.6 3.6 0 0 1 6.4 2.3c0 4.5-6.4 8.5-6.4 8.5z"/></svg><span class="stamp-unit" style="margin:0 0 .15rem">tours from</span><span class="stamp-price">₱2,950</span></div></div>
+              <h2 id="finder-title">Where to, love?</h2>
+              <div class="finder-line">
+                <label for="f-dest">To</label>
+                <select id="f-dest" name="dest">
+                  <option value="">Anywhere romantic</option>
+                  <option value="tagaytay">Tagaytay</option>
+                  <option value="batangas">Batangas</option>
+                  <option value="bohol">Bohol</option>
+                  <option value="boracay">Boracay</option>
+                  <option value="palawan">Palawan</option>
+                </select>
+              </div>
+              <div class="finder-line">
+                <label for="f-dur">For</label>
+                <select id="f-dur" name="dur">
+                  <option value="">Any length of time</option>
+                  <option value="day">A day trip</option>
+                  <option value="short">2 to 3 days</option>
+                  <option value="long">4 days or more</option>
+                </select>
+              </div>
+              <button class="btn btn-kilig" type="submit">Show matching tours</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <p class="hero-credit">A paraw at sunset, Boracay</p>
+    </section>
+
+    <section class="section" aria-labelledby="dest-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="dest-title">Five places we know by heart</h2>
+          <p class="lead">Each one suits a different kind of trip. Choose a place to see its tours.</p>
+        </div>
+        <div class="dest-row" id="dest-row"></div>
+      </div>
+    </section>
+
+    <section class="section bg-blush" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 section-head mw-100">
+          <div>
+            <h2 id="featured-title">Couples' favorites this season</h2>
+            <p class="lead mb-0">The three packages booked most often for anniversaries and honeymoons.</p>
+          </div>
+          <a class="btn btn-ink" href="tours.html">See all 11 tours</a>
+        </div>
+        <div class="row g-4 tour-grid pt-4" id="featured-tours"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="why-title">Why couples book with us</h2>
+        </div>
+        <div class="reasons">
+          <div>
+            <i class="bi bi-receipt" aria-hidden="true"></i>
+            <h3>Prices you can plan around</h3>
+            <p>Every package lists the price per guest, what's included and what isn't. No surprise fees at the pier.</p>
+          </div>
+          <div>
+            <i class="bi bi-people" aria-hidden="true"></i>
+            <h3>Private by default</h3>
+            <p>Your own van and your own boat. We don't seat you with strangers on a trip that's meant for two.</p>
+          </div>
+          <div>
+            <i class="bi bi-sunrise" aria-hidden="true"></i>
+            <h3>Paced for two</h3>
+            <p>Early starts to beat the crowds at the famous spots, and free hours to do nothing together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-plum quiz-band" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="quiz-band-photo">
+              <img src="https://images.unsplash.com/photo-1768307389307-74b25da699f9?auto=format&amp;fit=crop&amp;q=70&amp;w=1000&amp;h=750"
+                   alt="Couple sitting together watching a vibrant sunset over the sea with boats on the water" loading="lazy">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h2 id="quiz-title">Not sure where to go?</h2>
+            <p class="lead mt-3">Answer four quick questions about time, budget and the kind of moment you want. We'll match you with the packages that fit best.</p>
+            <a class="btn btn-kilig btn-lg mt-3" href="match.html">Find our match</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="note-title">
+      <div class="container">
+        <h2 id="note-title" class="visually-hidden">A note from a couple who traveled with us</h2>
+        <figure class="mb-0">
+          <blockquote class="love-note">&ldquo;He proposed at the Fortune Island columns. The team helped him plan it and kept it secret from me for a month.&rdquo;</blockquote>
+          <figcaption class="love-note-by">
+            <img src="https://images.unsplash.com/photo-1563196638-8c9457546e5f?auto=format&amp;fit=crop&amp;q=70&amp;w=160&amp;h=160" alt="" loading="lazy">
+            <span><strong>Rina and Jules</strong> Fortune Island Cove Weekend</span>
+          </figcaption>
+        </figure>
+        <a class="btn btn-ink mt-4" href="gallery.html#love-notes">Read more love notes</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="footer-brand mb-2">Kilig Escapes</p>
+          <p>Romantic day tours and island-hopping packages across the Philippines, planned for two.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tours.html">All tours</a></li>
+            <li><a href="match.html">Find your match</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="tips.html">Tips &amp; FAQ</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Destinations</h2>
+          <ul>
+            <li><a href="tours.html?dest=tagaytay">Tagaytay</a></li>
+            <li><a href="tours.html?dest=batangas">Batangas</a></li>
+            <li><a href="tours.html?dest=bohol">Bohol</a></li>
+            <li><a href="tours.html?dest=boracay">Boracay</a></li>
+            <li><a href="tours.html?dest=palawan">Palawan</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h2>Talk to us</h2>
+          <ul>
+            <li><a href="tel:+639175550142"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+63 917 555 0142</a></li>
+            <li><a href="mailto:hello@kiligescapes.ph"><i class="bi bi-envelope me-2" aria-hidden="true"></i>hello@kiligescapes.ph</a></li>
+            <li><a href="contact.html#message"><i class="bi bi-chat-heart me-2" aria-hidden="true"></i>Send us a message</a></li>
+            <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Monday to Saturday, 9 AM to 7 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-fine d-flex flex-wrap justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Kilig Escapes. Sample prices in Philippine pesos, per guest. Flights not included unless stated.</span>
+        <span>Photos from <a href="https://unsplash.com" rel="noopener">Unsplash</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find your match | Kilig Escapes</title>
+  <meta name="description" content="Answer four questions and get matched with the romantic getaway that fits your time, budget and travel style.">
+  <meta name="theme-color" content="#F72585">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body data-page="match">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/logo.svg" alt="" class="brand-mark" width="34" height="34">
+        Kilig Escapes
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+              aria-controls="site-menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="site-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours</a></li>
+          <li class="nav-item"><a class="nav-link" href="match.html" aria-current="page">Find your match</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Tips &amp; FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="main">
+    <header class="page-head">
+      <div class="container">
+        <nav aria-label="Breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Find your match</li>
+          </ol>
+        </nav>
+        <h1>Find the getaway that fits you two</h1>
+        <p class="lead">Four questions, about a minute. We'll rank all 11 packages and show the three that fit best.</p>
+      </div>
+    </header>
+
+    <section class="section-tight">
+      <div class="container">
+        <form class="quiz" id="quiz" novalidate>
+          <div class="quiz-progress" aria-hidden="true"><span id="quiz-bar" style="width: 25%"></span></div>
+
+          <fieldset class="quiz-step" data-step="1">
+            <p class="quiz-step-label">Question 1 of 4</p>
+            <legend class="h2" tabindex="-1">How much time do you have together?</legend>
+            <div class="quiz-options">
+              <input type="radio" name="time" id="time-day" value="day"><label for="time-day"><i class="bi bi-sun" aria-hidden="true"></i><span>A single day<small>Back home by dinner</small></span></label>
+              <input type="radio" name="time" id="time-weekend" value="weekend"><label for="time-weekend"><i class="bi bi-moon-stars" aria-hidden="true"></i><span>A weekend<small>One or two nights away</small></span></label>
+              <input type="radio" name="time" id="time-long" value="long"><label for="time-long"><i class="bi bi-suitcase2" aria-hidden="true"></i><span>A real vacation<small>Four days or more</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="2" hidden>
+            <p class="quiz-step-label">Question 2 of 4</p>
+            <legend class="h2" tabindex="-1">Which moment do you keep imagining?</legend>
+            <div class="quiz-options">
+              <input type="radio" name="moment" id="m-cozy" value="cozy"><label for="m-cozy"><i class="bi bi-cup-hot" aria-hidden="true"></i><span>Coffee with a cool-air view<small>Sweaters, soup and a volcano</small></span></label>
+              <input type="radio" name="moment" id="m-sea" value="sea"><label for="m-sea"><i class="bi bi-water" aria-hidden="true"></i><span>Snorkeling over a reef<small>Turtles, coral and a boat lunch</small></span></label>
+              <input type="radio" name="moment" id="m-sunset" value="sunset"><label for="m-sunset"><i class="bi bi-sunset" aria-hidden="true"></i><span>Barefoot sunset on white sand<small>Sails, music and warm water</small></span></label>
+              <input type="radio" name="moment" id="m-lagoon" value="lagoon"><label for="m-lagoon"><i class="bi bi-compass" aria-hidden="true"></i><span>Paddling into a hidden lagoon<small>Cliffs, kayaks and clear water</small></span></label>
+              <input type="radio" name="moment" id="m-hills" value="hills"><label for="m-hills"><i class="bi bi-tree" aria-hidden="true"></i><span>Rolling hills and old churches<small>Countryside, river lunch, history</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="3" hidden>
+            <p class="quiz-step-label">Question 3 of 4</p>
+            <legend class="h2" tabindex="-1">What's your budget per person?</legend>
+            <div class="quiz-options">
+              <input type="radio" name="budget" id="b-1" value="5000"><label for="b-1"><i class="bi bi-wallet2" aria-hidden="true"></i><span>Under ₱5,000<small>A sweet day out</small></span></label>
+              <input type="radio" name="budget" id="b-2" value="15000"><label for="b-2"><i class="bi bi-cash-stack" aria-hidden="true"></i><span>₱5,000 to ₱15,000<small>A weekend treat</small></span></label>
+              <input type="radio" name="budget" id="b-3" value="30000"><label for="b-3"><i class="bi bi-gem" aria-hidden="true"></i><span>₱15,000 to ₱30,000<small>Honeymoon territory</small></span></label>
+              <input type="radio" name="budget" id="b-4" value="999999"><label for="b-4"><i class="bi bi-stars" aria-hidden="true"></i><span>Whatever makes it special<small>Once-in-a-lifetime trip</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="4" hidden>
+            <p class="quiz-step-label">Question 4 of 4</p>
+            <legend class="h2" tabindex="-1">How far are you happy to travel?</legend>
+            <div class="quiz-options">
+              <input type="radio" name="travel" id="tr-drive" value="drive"><label for="tr-drive"><i class="bi bi-car-front" aria-hidden="true"></i><span>A drive from Manila<small>No flights, no airports</small></span></label>
+              <input type="radio" name="travel" id="tr-flight" value="flight"><label for="tr-flight"><i class="bi bi-airplane" aria-hidden="true"></i><span>A short flight is fine<small>An hour or so in the air</small></span></label>
+              <input type="radio" name="travel" id="tr-any" value="any"><label for="tr-any"><i class="bi bi-globe-asia-australia" aria-hidden="true"></i><span>Anywhere beautiful<small>Distance doesn't matter</small></span></label>
+            </div>
+          </fieldset>
+
+          <p class="text-danger small mt-3 mb-0" id="quiz-error" role="alert" hidden>Choose one answer to continue.</p>
+
+          <div class="quiz-actions" id="quiz-actions">
+            <button type="button" class="btn btn-ink" id="quiz-back" disabled>Back</button>
+            <button type="button" class="btn btn-kilig" id="quiz-next">Next question</button>
+          </div>
+        </form>
+
+        <div id="quiz-results" hidden>
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5">
+            <div>
+              <h2 tabindex="-1" id="results-title">Your best matches</h2>
+              <p class="lead mb-0" id="results-summary"></p>
+            </div>
+            <button type="button" class="btn btn-ink" id="quiz-restart">Start over</button>
+          </div>
+          <div class="row g-4 tour-grid pt-3" id="results-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <p class="footer-brand mb-2">Kilig Escapes</p>
+          <p>Romantic day tours and island-hopping packages across the Philippines, planned for two.</p>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tours.html">All tours</a></li>
+            <li><a href="match.html">Find your match</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="tips.html">Tips &amp; FAQ</a></li>
+            <li><a href="about.html">About us</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2>Destinations</h2>
+          <ul>
+            <li><a href="tours.html?dest=tagaytay">Tagaytay</a></li>
+            <li><a href="tours.html?dest=batangas">Batangas</a></li>
+            <li><a href="tours.html?dest=bohol">Bohol</a></li>
+            <li><a href="tours.html?dest=boracay">Boracay</a></li>
+            <li><a href="tours.html?dest=palawan">Palawan</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h2>Talk to us</h2>
+          <ul>
+            <li><a href="tel:+639175550142"><i class="bi bi-telephone me-2" aria-hidden="true"></i>+63 917 555 0142</a></li>
+            <li><a href="mailto:hello@kiligescapes.ph"><i class="bi bi-envelope me-2" aria-hidden="true"></i>hello@kiligescapes.ph</a></li>
+            <li><a href="contact.html#message"><i class="bi bi-chat-heart me-2" aria-hidden="true"></i>Send us a message</a></li>
+            <li><i class="bi bi-clock me-2" aria-hidden="true"></i>Monday to Saturday, 9 AM to 7 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-fine d-flex flex-wrap justify-content-between gap-2">
+        <span>&copy; <span data-year>2026</span> Kilig Escapes. Sample prices in Philippine pesos, per guest. Flights not included unless stated.</span>
+        <span>Photos from <a href="https://unsplash.com" rel="noopener">Unsplash</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/quiz.js"></script>
+</body>
+</html>
